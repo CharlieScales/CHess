@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chess Control Map vs Bot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <h1>Chess Control Map vs Bot</h1>
+    <p>
+      Click a white piece, then click a destination square to move.
+      Squares are tinted green where white controls more, red where black controls more.
+    </p>
+
+    <div id="board"></div>
+
+    <div id="controls">
+      <button id="resetBtn">Reset position</button>
+      <label>
+        FEN:
+        <input type="text" id="fenInput" />
+      </label>
+      <button id="loadFenBtn">Load FEN</button>
+    </div>
+
+    <div id="status">Turn: White</div>
+  </div>
+
+  <!-- All logic lives in script.js as an ES module -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
